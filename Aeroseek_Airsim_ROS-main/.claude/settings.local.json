@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:minimax-algeng-chat-tts.oss-cn-wulanchabu.aliyuncs.com)",
+      "Bash(python testfly.py)",
+      "Bash(python3 testfly.py)",
+      "Bash(python -c \"import airsim; print\\(''airsim imported successfully''\\)\")",
+      "Bash(python -c \"import airsim\")",
+      "Bash(where python:*)",
+      "Bash(\"D:\\\\anaconda3\\\\python.exe\" \"c:\\\\Users\\\\maofa\\\\Desktop\\\\Fzx_Areosim_reproducion\\\\Aeroseek_Airsim_ROS-main\\\\Aeroseek_Airsim_ROS-main\\\\testfly.py\")",
+      "Bash(conda run:*)",
+      "Bash(conda env:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"import msgpackrpc; print\\(''ok''\\)\")",
+      "Bash(python -c \"import msgpackrpc; print\\(''msgpackrpc imported''\\)\")",
+      "Bash(\"D:\\\\anaconda3\\\\python.exe\" -c \"import msgpackrpc; print\\(''ok''\\)\")",
+      "Bash(\"D:\\\\anaconda3\\\\Scripts\\\\pip.exe\" install:*)",
+      "Bash(\"D:\\\\anaconda3\\\\Scripts\\\\pip.exe\" list:*)",
+      "Bash(\"D:\\\\anaconda3\\\\python.exe\" -c \"import msgpackrpc; print\\(''msgpackrpc ok''\\)\")",
+      "Bash(\"D:\\\\anaconda3\\\\python.exe\" -c \"import airsim; c = airsim.MultirotorClient\\(\\); print\\([m for m in dir\\(c\\) if ''circle'' in m.lower\\(\\) or ''fly'' in m.lower\\(\\)]\\)\")"
+    ]
+  }
+}

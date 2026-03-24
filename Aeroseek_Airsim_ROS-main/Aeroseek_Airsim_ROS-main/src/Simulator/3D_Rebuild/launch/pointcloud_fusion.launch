@@ -1,0 +1,24 @@
+<launch>
+    <!-- 3D Rebuild Node Launch File -->
+
+    <!-- 参数 -->
+    <arg name="max_depth" default="50.0" />
+    <arg name="min_depth" default="0.1" />
+    <arg name="voxel_size" default="0.1" />
+    <arg name="enable_fusion" default="true" />
+    <arg name="max_points" default="10000000" />
+
+    <!-- 启动3D重建节点 -->
+    <node name="3d_rebuild" pkg="3d_rebuild" type="pointcloud_fusion.py" output="screen" respawn="false">
+        <param name="max_depth" value="$(arg max_depth)" />
+        <param name="min_depth" value="$(arg min_depth)" />
+        <param name="voxel_size" value="$(arg voxel_size)" />
+        <param name="enable_fusion" value="$(arg enable_fusion)" />
+        <param name="max_points" value="$(arg max_points)" />
+    </node>
+
+    <!-- 可选: 启动RViz显示点云 -->
+    <!--
+    <node name="rviz" pkg="rviz" type="rviz" args="-d $(find 3d_rebuild)/config/pointcloud.rviz" required="false" />
+    -->
+</launch>
